@@ -1,0 +1,4 @@
+version: 1
+forge:
+  kind: github
+  per_pr_squash: true
